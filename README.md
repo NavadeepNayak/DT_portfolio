@@ -6,10 +6,8 @@ SO THIS IS AN EXAMPLE HOW WE CAN PUSH FROM GIT TO GITHUB
 I am learning Python, web development, Git, and technical documentation.
 
 ## Projects
-- **Python Calculator:** A command-line calculator.
-- **Responsive Web Page:** An HTML and CSS practice project.
+- **leraning path generator:** An API based python code
+- **Responsive web page :** Annapurna Bhavan an entire responsive website
 
-## How to Run
-```bash
 
-python calculator.py
+
